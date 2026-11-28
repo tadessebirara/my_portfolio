@@ -25,7 +25,7 @@ const heroImages = [
   "/images/hero/problem.png",
 ];
 
-const IMAGE_INTERVAL = 5000;
+const IMAGE_INTERVAL = 3000;
 const IMAGE_TRANSITION_DURATION = 1.2;
 
 // ========================================
