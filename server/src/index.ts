@@ -26,8 +26,6 @@ app.set("trust proxy", 1);
    CORS CONFIGURATION
    ============================================================ */
 
-// Add deployed frontend origins through CLIENT_URL.
-// Multiple origins can be separated with commas.
 const allowedOrigins = [
   "http://localhost:5173",
   "http://127.0.0.1:5173",
@@ -91,6 +89,23 @@ app.use(
     },
   }),
 );
+
+/* ============================================================
+   RENDER HEALTH CHECK
+   ============================================================ */
+
+// Dedicated endpoint for Render health monitoring.
+// Registered before API rate limiting.
+
+app.get("/health", (_req, res) => {
+  res.status(200).json({
+    success: true,
+    status: "healthy",
+    service: "portfolio-api",
+    uptime: process.uptime(),
+    timestamp: new Date().toISOString(),
+  });
+});
 
 /* ============================================================
    API RATE LIMITING
