@@ -12,7 +12,7 @@
 
   <p>
     <a href="https://www.linkedin.com/in/tadesse-birara-7bbf6b262/">LinkedIn</a> ·
-    <a href="#">Portfolio</a> ·
+    <a href="tadessebirara-portfolio.vercel.app">Portfolio</a> ·
     <a href="mailto:tadessebirara7@gmail.com">Email</a>
   </p>
 
